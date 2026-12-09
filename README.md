@@ -1,7 +1,5 @@
 # Validación automática de pedidos con VBA y Power Query
 
-> **BORRADOR, no publicar hasta la aprobación final.**
-
 Automatizo la validación de una descarga diaria de pedidos (más de 12 000 filas) con Power Query y una macro de VBA. Detecta duplicados y otros 5 tipos de errores de calidad, y genera reportes en un clic.
 
 *Datos 100 % sintéticos, generados con Python (semilla fija). El caso se inspira en un problema real de mi experiencia, sin datos de ninguna empresa.*
